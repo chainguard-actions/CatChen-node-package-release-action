@@ -23,6 +23,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.3.24 | [`v2.3.24`](https://github.com/chainguard-actions/CatChen-node-package-release-action/tree/v2.3.24) | [`6fee9a4`](https://github.com/CatChen/node-package-release-action/commit/6fee9a42bc7c8ee806166cdfe8be1a8ef9c759fc) | [`HARDENING.md`](https://github.com/chainguard-actions/CatChen-node-package-release-action/blob/v2.3.24/HARDENING.md) |
 | v2.3.25 | [`v2.3.25`](https://github.com/chainguard-actions/CatChen-node-package-release-action/tree/v2.3.25) | [`e23414b`](https://github.com/CatChen/node-package-release-action/commit/e23414b57285f18ea0e6424c9a7d4f29588d07c3) | [`HARDENING.md`](https://github.com/chainguard-actions/CatChen-node-package-release-action/blob/v2.3.25/HARDENING.md) |
 | v2.3.26 | [`v2.3.26`](https://github.com/chainguard-actions/CatChen-node-package-release-action/tree/v2.3.26) | [`6c41c71`](https://github.com/CatChen/node-package-release-action/commit/6c41c71ad7eeada1f913ac80c625cc1e8f0eda92) | [`HARDENING.md`](https://github.com/chainguard-actions/CatChen-node-package-release-action/blob/v2.3.26/HARDENING.md) |
+| v2.3.27 | [`v2.3.27`](https://github.com/chainguard-actions/CatChen-node-package-release-action/tree/v2.3.27) | [`f33a04e`](https://github.com/CatChen/node-package-release-action/commit/f33a04ea9d235e3bcd77c417114893aaf6cf569b) | [`HARDENING.md`](https://github.com/chainguard-actions/CatChen-node-package-release-action/blob/v2.3.27/HARDENING.md) |
 
 ## Privacy
 
